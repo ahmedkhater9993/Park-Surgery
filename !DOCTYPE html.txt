@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome at Park Surgery</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      text-align: center; 
+      background: #f5f5f5; 
+      margin: 0; 
+      padding: 0;
+    }
+    header {
+      background: #007bff;
+      color: white;
+      padding: 20px;
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+    }
+    h1 { margin: 0; font-size: 26px; }
+    h2 { margin: 10px 0 0; font-size: 18px; font-weight: normal; }
+    .link-container { 
+      margin: 30px auto; 
+      width: 90%; 
+      max-width: 400px; 
+    }
+    a { 
+      display: block; 
+      margin: 15px; 
+      padding: 15px; 
+      background: #007bff; 
+      color: #fff; 
+      text-decoration: none; 
+      border-radius: 12px; 
+      font-size: 18px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: background 0.3s;
+    }
+    a:hover { background: #0056b3; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome at Park Surgery</h1>
+    <h2>Self Help Service</h2>
+  </header>
+
+  <div class="link-container">
+    <a href="#">Service 1</a>
+    <a href="#">Service 2</a>
+    <a href="#">Service 3</a>
+    <a href="#">Contact Us</a>
+  </div>
+</body>
+</html>
